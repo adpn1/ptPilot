@@ -1,0 +1,11 @@
+{
+  "command": "DeleteTracks",
+  "request": {
+    "track_names": [
+      "Keys 1"
+    ]
+  },
+  "response": {
+    "success_count": 1
+  }
+}

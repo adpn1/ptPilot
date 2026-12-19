@@ -1,0 +1,15 @@
+{
+  "command": "GetTimelineSelection",
+  "request": {
+    "location_type": "TLType_Samples"
+  },
+  "response": {
+    "play_start_marker_time": "0",
+    "in_time": "624000",
+    "out_time": "638219",
+    "pre_roll_start_time": "528000",
+    "post_roll_stop_time": "1022219",
+    "pre_roll_enabled": false,
+    "post_roll_enabled": false
+  }
+}

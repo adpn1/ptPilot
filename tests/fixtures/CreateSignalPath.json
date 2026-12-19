@@ -1,0 +1,11 @@
+{
+  "command": "CreateSignalPath",
+  "request": {
+    "signalpath_name": "Drum Bus",
+    "signalpath_type": "SPType_Bus",
+    "signalpath_format": "SFormat_Stereo"
+  },
+  "response": {
+    "error": "PT_UnsupportedCommand: Creating signal paths of type 'SPType_Bus' is not yet implemented."
+  }
+}

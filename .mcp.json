@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "protools-test": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "protools-mcp"]
+    }
+  }
+}

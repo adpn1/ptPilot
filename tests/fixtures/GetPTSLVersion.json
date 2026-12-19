@@ -1,0 +1,9 @@
+{
+  "command": "GetPTSLVersion",
+  "request": {},
+  "response": {
+    "version": 2026
+  },
+  "captured": "2026-12-07",
+  "ptsl_version": 2026
+}

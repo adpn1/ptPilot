@@ -1,0 +1,11 @@
+{
+  "command": "SetTrackMuteState",
+  "request": {
+    "track_names": [
+      "Audio 2",
+      "Audio 3"
+    ],
+    "enabled": true
+  },
+  "response": null
+}

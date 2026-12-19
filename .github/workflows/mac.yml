@@ -1,0 +1,24 @@
+# Tests and packs ptPilot on a real Mac in the cloud. Manual only.
+name: mac
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with: { node-version: 26 }
+      - run: uv sync && uv run pytest -q
+      - run: npm ci && npx install-electron && npm test  # Electron 45 fetches its binary only on request
+        working-directory: app
+      - run: npm run pack
+        working-directory: app
+        env: { CSC_IDENTITY_AUTO_DISCOVERY: "false" }
+      - name: UI tests against the packed app
+        run: PILOT_EXE="$(ls -d release/mac-arm64/ptPilot.app)/Contents/MacOS/ptPilot" npm test
+        working-directory: app
+      - uses: actions/upload-artifact@v4
+        with: { name: ptPilot-mac-unsigned, path: app/release/*.dmg }

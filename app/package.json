@@ -1,0 +1,28 @@
+{
+  "name": "ptpilot",
+  "productName": "ptPilot",
+  "version": "0.2.0",
+  "description": "Sorts, colours and folders a messy Pro Tools session in one click.",
+  "author": "ptPilot contributors",
+  "private": true,
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "tsc --noEmit",
+    "start": "npm run build && electron .",
+    "demo": "npm run build && electron . --demo",
+    "test": "npm run check && npm run build && node --test test/ui.mjs",
+    "pack": "node pack.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/space-mono": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "typescript": "^7.0.2"
+  },
+  "license": "MIT"
+}

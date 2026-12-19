@@ -1,0 +1,16 @@
+{
+  "command": "GetMainCounterFormat",
+  "request": {},
+  "response": {
+    "current_setting": "BarsBeats",
+    "possible_settings": [
+      "BarsBeats",
+      "MinSecs",
+      "TimeCode",
+      "FeetFrames",
+      "Samples"
+    ]
+  },
+  "captured": "2026-12-07",
+  "ptsl_version": 2026
+}

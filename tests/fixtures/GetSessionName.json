@@ -1,0 +1,9 @@
+{
+  "command": "GetSessionName",
+  "request": {},
+  "response": {
+    "session_name": "Demo Song"
+  },
+  "captured": "2026-12-07",
+  "ptsl_version": 2026
+}

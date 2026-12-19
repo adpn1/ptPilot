@@ -1,0 +1,27 @@
+{
+  "command": "ImportAudioToClipList",
+  "request": {
+    "file_list": [
+      "E:\\Samples\\Drums\\Kicks\\Soft Kick.wav"
+    ],
+    "audio_operations": "ConvertAudio",
+    "destination_path": "d:\\ptPilot\\Sessions\\_sandbox\\ptmcp_sandbox\\Audio Files"
+  },
+  "response": {
+    "file_list": [
+      {
+        "original_input_path": "e:\\Samples\\Drums\\Kicks\\Soft Kick.wav",
+        "destination_file_list": [
+          {
+            "file_id": "fed12ff5-e1f9-9440-a53e-78dbf6481029",
+            "file_path": "d:\\ptPilot\\Sessions\\_sandbox\\ptmcp_sandbox\\Audio Files\\Soft Kick.3.wav",
+            "clip_id_list": [
+              "48908019-3563-094f-99c0-875cdf9938ed"
+            ]
+          }
+        ]
+      }
+    ],
+    "failure_list": []
+  }
+}

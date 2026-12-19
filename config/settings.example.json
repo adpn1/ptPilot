@@ -1,0 +1,12 @@
+{
+  "sessions_root": "C:\\path\\to\\ptPilot\\Sessions",
+  "sandbox_root": "C:\\path\\to\\ptPilot\\Sessions\\_sandbox",
+  "sample_roots": [
+    "D:\\Samples"
+  ],
+  "sample_excludes": [],
+  "ptsl_address": "localhost:31416",
+  "company_name": "ptPilot",
+  "application_name": "protools-mcp",
+  "color_map": {}
+}

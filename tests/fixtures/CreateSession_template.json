@@ -1,0 +1,17 @@
+{
+  "command": "CreateSession",
+  "request": {
+    "session_name": "fxt",
+    "session_location": "<SANDBOX_DIR>",
+    "file_type": "FT_WAVE",
+    "sample_rate": "SR_48000",
+    "bit_depth": "Bit24",
+    "input_output_settings": "IO_Last",
+    "is_interleaved": true,
+    "is_cloud_project": false,
+    "create_from_template": true,
+    "template_group": "Getting Started",
+    "template_name": "Beats"
+  },
+  "response": null
+}

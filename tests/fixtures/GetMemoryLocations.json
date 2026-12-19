@@ -1,0 +1,97 @@
+{
+  "command": "GetMemoryLocations",
+  "request": {},
+  "response": {
+    "pagination_response": {
+      "total": 4,
+      "offset": 0,
+      "limit": 0
+    },
+    "memory_locations": [
+      {
+        "number": 1,
+        "name": "ProbeA",
+        "location": "MLC_MainRuler",
+        "reference": "MLR_BarBeat",
+        "start_time": "    1| 1| 000",
+        "end_time": "    1| 1| 000",
+        "time_properties": "TP_Marker",
+        "general_properties": {
+          "zoom_settings": false,
+          "pre_post_roll_times": false,
+          "track_visibility": false,
+          "track_heights": false,
+          "group_enables": false,
+          "window_configuration": false,
+          "window_configuration_index": 0,
+          "window_configuration_name": "(none)"
+        },
+        "comments": "",
+        "color_index": 13
+      },
+      {
+        "number": 2,
+        "name": "ProbeSel",
+        "location": "MLC_MainRuler",
+        "reference": "MLR_Absolute",
+        "start_time": "96000",
+        "end_time": "192000",
+        "time_properties": "TP_Selection",
+        "general_properties": {
+          "zoom_settings": false,
+          "pre_post_roll_times": false,
+          "track_visibility": false,
+          "track_heights": false,
+          "group_enables": false,
+          "window_configuration": false,
+          "window_configuration_index": 0,
+          "window_configuration_name": "(none)"
+        },
+        "comments": "",
+        "color_index": 5
+      },
+      {
+        "number": 3,
+        "name": "ProbeTC",
+        "location": "MLC_MainRuler",
+        "reference": "MLR_Absolute",
+        "start_time": "192000",
+        "end_time": "192000",
+        "time_properties": "TP_Marker",
+        "general_properties": {
+          "zoom_settings": false,
+          "pre_post_roll_times": false,
+          "track_visibility": false,
+          "track_heights": false,
+          "group_enables": false,
+          "window_configuration": false,
+          "window_configuration_index": 0,
+          "window_configuration_name": "(none)"
+        },
+        "comments": "",
+        "color_index": 7
+      },
+      {
+        "number": 7,
+        "name": "ProbeB4",
+        "location": "MLC_MainRuler",
+        "reference": "MLR_BarBeat",
+        "start_time": "    4| 1| 000",
+        "end_time": "    4| 1| 000",
+        "time_properties": "TP_Marker",
+        "general_properties": {
+          "zoom_settings": false,
+          "pre_post_roll_times": false,
+          "track_visibility": false,
+          "track_heights": false,
+          "group_enables": false,
+          "window_configuration": false,
+          "window_configuration_index": 0,
+          "window_configuration_name": "(none)"
+        },
+        "comments": "hi",
+        "color_index": 12
+      }
+    ]
+  }
+}

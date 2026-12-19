@@ -1,0 +1,7 @@
+{
+  "command": "CloseSession",
+  "request": {
+    "save_on_close": false
+  },
+  "response": null
+}

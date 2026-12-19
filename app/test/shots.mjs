@@ -1,0 +1,21 @@
+// Walks through the app on the made-up song and saves a picture of every page. node test/shots.mjs <out folder>
+import { _electron } from "playwright-core";
+import { mkdtempSync, mkdirSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+const out = process.argv[2]; mkdirSync(out, { recursive: true });
+const app = await _electron.launch({ executablePath: "node_modules/electron/dist/electron.exe", args: [".", "--demo"], env: { ...process.env, PILOT_USER_DATA: mkdtempSync(join(tmpdir(), "pilot-ui-")) } });
+const w = await app.firstWindow(); w.on("console", (m) => console.log("console:", m.text())); w.on("pageerror", (e) => console.log("pageerror:", e.message));
+const shot = (n) => w.screenshot({ path: join(out, `${n}.png`) });
+await w.getByRole("button",{name:"Clean it up"}).waitFor(); await w.waitForTimeout(700); await shot("1-home");
+await w.getByRole("button",{name:"Clean it up"}).click(); await w.getByText("Now", { exact: true }).waitFor(); await w.waitForTimeout(350); await shot("2-now");
+await w.waitForTimeout(700); await shot("3-moving"); await w.waitForTimeout(1500); await shot("4-sorted");
+await w.getByText(/Listen to/).click(); await w.waitForTimeout(1500); await shot("5-card");
+await w.keyboard.press("4"); await w.waitForTimeout(400); await shot("6-kind"); await w.keyboard.press("1"); await w.waitForTimeout(1200); await shot("7-card2");
+await w.keyboard.press("1"); await w.waitForTimeout(1200); await w.keyboard.press("0"); await w.waitForTimeout(900); await shot("8-list");
+await w.getByText("Sort it").click(); await w.waitForTimeout(3300); await shot("9-work");
+await w.getByText("Sorted.").waitFor(); await w.waitForTimeout(350); await shot("10-done");
+await w.getByText("Make music").click(); await w.getByText("Back to the original").waitFor(); await shot("11-home-undo");
+await w.getByLabel("Settings").click(); await w.waitForTimeout(700); await shot("12-settings");
+await w.locator(".scroll").evaluate((e) => e.scrollTo(0, 9999)); await w.getByLabel("Look up a word").fill("crunch"); await w.waitForTimeout(300); await shot("13-settings2");
+await app.close();

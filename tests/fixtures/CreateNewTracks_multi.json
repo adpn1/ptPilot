@@ -1,0 +1,28 @@
+{
+  "command": "CreateNewTracks",
+  "request": {
+    "number_of_tracks": 3,
+    "track_name": "Audio",
+    "track_format": "TF_Stereo",
+    "track_type": "TT_Audio",
+    "track_timebase": "TTB_Samples"
+  },
+  "response": {
+    "number_of_tracks": 3,
+    "pagination_response": {
+      "total": 3,
+      "offset": 0,
+      "limit": 0
+    },
+    "created_track_names": [
+      "Audio 1",
+      "Audio 2",
+      "Audio 3"
+    ],
+    "created_track_ids": [
+      "{00000000-2a000000-b7e70e00-42ba9ff3}",
+      "{00000000-2a000000-d3e70e00-44ba9ff3}",
+      "{00000000-2a000000-dfe70e00-46ba9ff3}"
+    ]
+  }
+}

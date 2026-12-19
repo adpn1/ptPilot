@@ -1,0 +1,12 @@
+{
+  "command": "SetTrackTimebase",
+  "request": {
+    "track_names": [
+      "Audio 1"
+    ],
+    "timebase": "TTB_Ticks"
+  },
+  "response": {
+    "success_count": 1
+  }
+}

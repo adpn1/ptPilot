@@ -1,0 +1,14 @@
+{
+  "command": "GetSessionPath",
+  "request": {},
+  "response": {
+    "session_path": {
+      "info": {
+        "is_online": false
+      },
+      "path": "e:\\Music\\Demo Song\\Demo Song.ptx"
+    }
+  },
+  "captured": "2026-12-07",
+  "ptsl_version": 2026
+}

@@ -1,0 +1,128 @@
+{
+  "command": "GetClipList",
+  "request": {},
+  "response": {
+    "pagination_response": {
+      "total": 3,
+      "offset": 0,
+      "limit": 0
+    },
+    "clip_list": [
+      {
+        "clip_id": "aed777e3-f185-224a-b2bb-24c6f2b2c254",
+        "clip_full_name": "Kick 16.1.L",
+        "clip_root_name": "Kick 16.1",
+        "start_point": {
+          "time_type": "BTType_Samples",
+          "position": 0
+        },
+        "end_point": {
+          "time_type": "BTType_Samples",
+          "position": 9959
+        },
+        "sync_point": {
+          "time_type": "BTType_Samples",
+          "position": 0
+        },
+        "original_timestamp_point": {
+          "time_type": "TLType_Samples",
+          "location": "0"
+        },
+        "user_timestamp_point": {
+          "time_type": "TLType_Samples",
+          "location": "0"
+        },
+        "clip_type": "ClipType_Audio",
+        "is_online": true,
+        "file_id": "6390b565-257f-e242-accc-c3c839f81eda",
+        "src_start_point": {
+          "time_type": "BTType_Samples",
+          "position": 0
+        },
+        "src_end_point": {
+          "time_type": "BTType_Samples",
+          "position": 9959
+        },
+        "transpose_semitones": 0,
+        "transpose_cents": 0
+      },
+      {
+        "clip_id": "0e82e462-e08d-6244-9890-b7ad427e78dd",
+        "clip_full_name": "Kick 16.1.R",
+        "clip_root_name": "Kick 16.1",
+        "start_point": {
+          "time_type": "BTType_Samples",
+          "position": 0
+        },
+        "end_point": {
+          "time_type": "BTType_Samples",
+          "position": 9959
+        },
+        "sync_point": {
+          "time_type": "BTType_Samples",
+          "position": 0
+        },
+        "original_timestamp_point": {
+          "time_type": "TLType_Samples",
+          "location": "0"
+        },
+        "user_timestamp_point": {
+          "time_type": "TLType_Samples",
+          "location": "0"
+        },
+        "clip_type": "ClipType_Audio",
+        "is_online": true,
+        "file_id": "6390b565-257f-e242-accc-c3c839f81eda",
+        "src_start_point": {
+          "time_type": "BTType_Samples",
+          "position": 0
+        },
+        "src_end_point": {
+          "time_type": "BTType_Samples",
+          "position": 9959
+        },
+        "transpose_semitones": 0,
+        "transpose_cents": 0
+      },
+      {
+        "clip_id": "1be807f0-189f-d342-a372-c77b9ad0b400",
+        "clip_full_name": "Kick 16.2.L",
+        "clip_root_name": "Kick 16.2",
+        "start_point": {
+          "time_type": "BTType_Samples",
+          "position": 0
+        },
+        "end_point": {
+          "time_type": "BTType_Samples",
+          "position": 9959
+        },
+        "sync_point": {
+          "time_type": "BTType_Samples",
+          "position": 0
+        },
+        "original_timestamp_point": {
+          "time_type": "TLType_Samples",
+          "location": "0"
+        },
+        "user_timestamp_point": {
+          "time_type": "TLType_Samples",
+          "location": "0"
+        },
+        "clip_type": "ClipType_Audio",
+        "is_online": true,
+        "file_id": "3846cdb2-eb54-3649-96c2-b4e6a118b83a",
+        "src_start_point": {
+          "time_type": "BTType_Samples",
+          "position": 0
+        },
+        "src_end_point": {
+          "time_type": "BTType_Samples",
+          "position": 9959
+        },
+        "transpose_semitones": 0,
+        "transpose_cents": 0
+      }
+    ]
+  },
+  "note": "trimmed to 3 clips"
+}

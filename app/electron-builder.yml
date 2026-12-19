@@ -1,0 +1,37 @@
+appId: app.ptpilot
+productName: ptPilot
+copyright: Free and open source. Not affiliated with Avid.
+directories: { output: release, buildResources: assets }
+files: [dist/**, package.json]
+extraResources: [{ from: engine, to: engine }]
+electronLanguages: [en-US]
+win:
+  target: nsis
+  icon: assets/icon.png
+mac:
+  target: [{ target: dmg, arch: [arm64] }]   # the engine is built for the Mac it's packed on
+  category: public.app-category.music
+  icon: assets/icon.png
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: assets/entitlements.mac.plist
+  entitlementsInherit: assets/entitlements.mac.plist
+  extendInfo:
+    NSAppleEventsUsageDescription: ptPilot answers Pro Tools pop-ups while it sorts your song.
+dmg:
+  artifactName: ptPilot-${version}-${arch}.dmg
+nsis:
+  artifactName: ptPilot-Setup-${version}.exe
+  # Guided: just me or everyone, folder, a choices page (assets/installer.nsh), then "Run ptPilot".
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  runAfterFinish: true
+  deleteAppDataOnUninstall: false
+  shortcutName: ptPilot
+  include: assets/installer.nsh
+  installerSidebar: assets/installerSidebar.bmp
+  uninstallerSidebar: assets/installerSidebar.bmp
+  installerHeader: assets/installerHeader.bmp

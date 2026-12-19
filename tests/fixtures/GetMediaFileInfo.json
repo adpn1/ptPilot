@@ -1,0 +1,31 @@
+{
+  "command": "GetMediaFileInfo",
+  "request": {
+    "file_id": "fed12ff5-e1f9-9440-a53e-78dbf6481029"
+  },
+  "response": {
+    "audio_file_info": {
+      "original_timestamp": {
+        "time_type": "TLType_Samples",
+        "location": "0"
+      },
+      "user_timestamp": {
+        "time_type": "TLType_Samples",
+        "location": "0"
+      },
+      "sample_rate": "SR_48000",
+      "file_id": "fed12ff5-e1f9-9440-a53e-78dbf6481029",
+      "smpte_uid": "060a2b340101010501010f1013-000000-0000000000000000-000000000000-0000",
+      "encoding": "Bit24",
+      "num_channels": 1,
+      "protools_umid": "AAAAAAAAAAAA",
+      "file_path": "d:\\ptPilot\\Sessions\\_sandbox\\ptmcp_sandbox\\Audio Files\\Soft Kick.3.wav",
+      "file_type": "FT_WAVE",
+      "length": {
+        "time_type": "BTType_Samples",
+        "length": 14219
+      },
+      "stem_format": "SFormat_Mono"
+    }
+  }
+}

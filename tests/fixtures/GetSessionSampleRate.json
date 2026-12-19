@@ -1,0 +1,9 @@
+{
+  "command": "GetSessionSampleRate",
+  "request": {},
+  "response": {
+    "sample_rate": "SR_48000"
+  },
+  "captured": "2026-12-07",
+  "ptsl_version": 2026
+}

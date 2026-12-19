@@ -1,0 +1,7 @@
+{
+  "command": "OpenSession",
+  "request": {
+    "session_path": "<SANDBOX_DIR>\\fx\\fx.ptx"
+  },
+  "response": null
+}

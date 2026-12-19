@@ -1,0 +1,14 @@
+{
+  "command": "GetSessionBitDepth",
+  "request": {},
+  "response": {
+    "current_setting": "Bit24",
+    "possible_settings": [
+      "Bit16",
+      "Bit24",
+      "Bit32Float"
+    ]
+  },
+  "captured": "2026-12-07",
+  "ptsl_version": 2026
+}

@@ -1,0 +1,8 @@
+{
+  "command": "SaveSessionAs",
+  "request": {
+    "session_name": "fx2",
+    "session_location": "<SANDBOX_DIR>\\fx2"
+  },
+  "response": null
+}

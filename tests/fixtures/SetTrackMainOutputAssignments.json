@@ -1,0 +1,14 @@
+{
+  "command": "SetTrackMainOutputAssignments",
+  "request": {
+    "track_names": [
+      "Audio 3"
+    ],
+    "signalpath_ids": [
+      "Drum Bus"
+    ]
+  },
+  "response": {
+    "error": "PT_InvalidParameter: Signal path with ID \"Drum Bus\" was not found"
+  }
+}

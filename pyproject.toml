@@ -1,0 +1,30 @@
+[project]
+name = "ptpilot"
+version = "0.2.0"
+description = "ptPilot: sorts, colors and folders Pro Tools sessions. Also a local MCP server (stdio) that drives Pro Tools through PTSL."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = "==3.12.*"
+dependencies = [
+    "fastmcp~=4.2.7",
+    "pydantic>=2",
+    "py-ptsl==602.0.1",
+    "soundfile",
+]
+
+[project.scripts]
+protools-mcp = "protools_mcp.server:main"
+
+[dependency-groups]
+dev = ["pytest"]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = ["ptpilot", "protools_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

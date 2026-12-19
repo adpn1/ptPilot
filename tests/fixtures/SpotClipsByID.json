@@ -1,0 +1,17 @@
+{
+  "command": "SpotClipsByID",
+  "request": {
+    "src_clips": [
+      "48908019-3563-094f-99c0-875cdf9938ed"
+    ],
+    "dst_track_name": "P4 Mono",
+    "dst_location_data": {
+      "location_type": "Start",
+      "location": {
+        "location": "624000",
+        "time_type": "TLType_Samples"
+      }
+    }
+  },
+  "response": null
+}

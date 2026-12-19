@@ -1,0 +1,16 @@
+{
+  "command": "GetTimeAsType",
+  "request": {
+    "location": {
+      "location": "9|1|000",
+      "time_type": "TLType_BarsBeats"
+    },
+    "time_type": "TLType_Samples"
+  },
+  "response": {
+    "converted_location": {
+      "time_type": "TLType_Samples",
+      "location": "768000"
+    }
+  }
+}

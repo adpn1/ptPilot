@@ -1,0 +1,31 @@
+{
+  "command": "Import",
+  "request": {
+    "session_path": "C:\\x\\song.ptx",
+    "import_type": "Session",
+    "session_data": {
+      "audio_options": "LinkToSourceAudio",
+      "audio_handle_size": 1000,
+      "video_options": "LinkToSourceVideo",
+      "match_options": "MT_MatchTracks",
+      "playlist_options": "ImportReplaceExistingPlaylists",
+      "track_data_to_import": {
+        "track_data_preset_path": "",
+        "clip_gain": true,
+        "clips_and_media": true,
+        "volume_automation": true
+      },
+      "timecode_mapping_units": "MaintainAbsoluteTimeCodeValues",
+      "timecode_mapping_start_time": "01:00:00:00",
+      "adjust_session_start_time_to_match_source": false
+    },
+    "audio_data": {
+      "file_list": [],
+      "audio_operations": "AOperations_Unknown",
+      "destination_path": "",
+      "destination": "MDestination_Unknown",
+      "location": "MLocation_Unknown"
+    }
+  },
+  "response": null
+}

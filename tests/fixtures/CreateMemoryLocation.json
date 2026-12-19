@@ -1,0 +1,12 @@
+{
+  "command": "CreateMemoryLocation",
+  "request": {
+    "name": "FixtureMarker",
+    "start_time": "2|1|000",
+    "end_time": "2|1|000",
+    "time_properties": "TP_Marker",
+    "reference": "MLR_BarBeat",
+    "location": "MLC_MainRuler"
+  },
+  "response": null
+}

@@ -1,0 +1,13 @@
+{
+  "command": "SetTrackColor",
+  "request": {
+    "track_names": [
+      "Audio 3",
+      "Audio 4"
+    ],
+    "color_index": 69
+  },
+  "response": {
+    "success_count": 2
+  }
+}
